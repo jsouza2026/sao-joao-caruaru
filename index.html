@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>São João de Caruaru</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content container">
+      <h1>São João de Caruaru</h1>
+      <p>
+        Organização, divulgação e consulta da programação cultural, polos,
+        barracas e atrações do evento.
+      </p>
+      <a href="#programacao" class="btn">Ver programação</a>
+    </div>
+  </header>
+
+  <nav class="menu">
+    <div class="container nav-wrap">
+      <div class="logo">São João 2026</div>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#programacao">Programação</a></li>
+        <li><a href="#polos">Polos</a></li>
+        <li><a href="#barracas">Barracas</a></li>
+        <li><a href="#cadastro">Cadastro</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section id="sobre" class="section container">
+      <h2>Informações Úteis</h2>
+      <p>
+        Aqui te auxiliamos a visualizar a organização e divulgação do
+        São João de Caruaru, reunindo em um só lugar informações sobre shows,
+        quadrilhas, polos culturais, barracas e participantes.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Agenda inteligente</h3>
+          <p>Consulte eventos por data, local ou tipo de atração.</p>
+        </article>
+        <article class="card">
+          <h3>Polos culturais</h3>
+          <p>Visualize os principais locais onde ocorrem as atividades.</p>
+        </article>
+        <article class="card">
+          <h3>Comércio local</h3>
+          <p>Divulgação de barracas, comidas típicas e serviços.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="programacao" class="section section-alt">
+      <div class="container">
+        <h2>Programação cultural</h2>
+
+        <div class="filters">
+          <input type="text" id="buscaEvento" placeholder="Buscar por atração, local ou tipo..." />
+          <select id="filtroData">
+            <option value="">Todas as datas</option>
+          </select>
+          <select id="filtroTipo">
+            <option value="">Todos os tipos</option>
+            <option value="Show">Show</option>
+            <option value="Quadrilha">Quadrilha</option>
+            <option value="Cultura Popular">Cultura Popular</option>
+          </select>
+        </div>
+
+        <div id="listaEventos" class="grid-list"></div>
+      </div>
+    </section>
+
+    <section id="polos" class="section container">
+      <h2>Polos culturais</h2>
+      <div id="listaPolos" class="cards"></div>
+    </section>
+
+    <section id="barracas" class="section section-alt">
+      <div class="container">
+        <h2>Barracas e comidas típicas</h2>
+        <div id="listaBarracas" class="cards"></div>
+      </div>
+    </section>
+
+    <section id="cadastro" class="section container">
+      <h2>Cadastro de participante</h2>
+      <p class="small-text">
+        Cadastro para quadrilhas, artistas, artesãos ou barraqueiros.
+      </p>
+
+      <form id="formCadastro" class="form-card">
+        <div class="form-grid">
+          <div>
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" required />
+          </div>
+          <div>
+            <label for="categoria">Categoria</label>
+            <select id="categoria" required>
+              <option value="">Selecione</option>
+              <option value="Quadrilha">Quadrilha</option>
+              <option value="Artista">Artista</option>
+              <option value="Artesão">Artesão</option>
+              <option value="Barraqueiro">Barraqueiro</option>
+            </select>
+          </div>
+          <div>
+            <label for="local">Local / Polo</label>
+            <input type="text" id="local" required />
+          </div>
+          <div>
+            <label for="contato">Contato</label>
+            <input type="text" id="contato" required />
+          </div>
+        </div>
+
+        <button type="submit" class="btn">Cadastrar</button>
+      </form>
+
+      <h3 class="subtitulo">Participantes cadastrados</h3>
+      <div id="listaCadastros" class="grid-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Caruaru | PE - 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
